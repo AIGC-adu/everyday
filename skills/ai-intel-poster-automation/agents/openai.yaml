@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 情报局自动海报"
+  short_description: "自动生成并推送 AI 情报局双版海报"
+  default_prompt: "Use $ai-intel-poster-automation to create today’s two AI 情报局 posters and prepare the DingTalk push."
